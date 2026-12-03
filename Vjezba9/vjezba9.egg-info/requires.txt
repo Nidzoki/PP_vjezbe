@@ -1,0 +1,8 @@
+mpi4py>=4.1
+numpy
+
+[:sys_platform != "win32"]
+mpich
+
+[:sys_platform == "win32"]
+impi-rt

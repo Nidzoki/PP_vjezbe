@@ -1,0 +1,14 @@
+[project]
+name = "vjezba9"
+version = "1.0.0"
+description = "Vježba 9: slanje i primanje poruka (mpi4py)"
+requires-python = ">=3.10"
+dependencies = [
+    "mpi4py>=4.1",
+    "mpich; sys_platform != 'win32'",
+    "impi-rt; sys_platform == 'win32'",
+    "numpy",
+]
+
+[tool.uv]
+package = false

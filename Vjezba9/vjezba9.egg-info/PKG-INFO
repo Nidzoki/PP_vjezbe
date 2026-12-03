@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: vjezba9
+Version: 1.0.0
+Summary: Vježba 9: slanje i primanje poruka (mpi4py)
+Requires-Python: >=3.10
+Requires-Dist: mpi4py>=4.1
+Requires-Dist: mpich; sys_platform != "win32"
+Requires-Dist: impi-rt; sys_platform == "win32"
+Requires-Dist: numpy

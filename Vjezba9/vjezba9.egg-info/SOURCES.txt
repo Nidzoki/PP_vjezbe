@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+primjeri/dijete.py
+primjeri/hello.py
+primjeri/point_to_point.py
+primjeri/roditelj.py
+primjeri/serijalizacija.py
+vjezba9.egg-info/PKG-INFO
+vjezba9.egg-info/SOURCES.txt
+vjezba9.egg-info/dependency_links.txt
+vjezba9.egg-info/requires.txt
+vjezba9.egg-info/top_level.txt
